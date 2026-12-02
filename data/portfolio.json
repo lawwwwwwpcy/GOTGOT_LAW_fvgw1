@@ -1,0 +1,173 @@
+{
+  "site": {
+    "title": "Law Che P. Gotgot | IT Student Portfolio",
+    "logoText": "batas",
+    "sidebarNote": "© 2026",
+    "navigation": [
+      { "id": "home", "label": "Home", "icon": "home" },
+      { "id": "about", "label": "About", "icon": "user" },
+      { "id": "skills", "label": "Skills", "icon": "code" },
+      { "id": "projects", "label": "Projects", "icon": "folder" },
+      { "id": "education", "label": "Education", "icon": "cap" },
+      { "id": "contact", "label": "Contact", "icon": "mail" }
+    ],
+    "sectionTitles": {
+      "about": "About me",
+      "skills": "Skills",
+      "projects": "Projects",
+      "education": "Education",
+      "contact": "Contact"
+    }
+  },
+
+  "personalInfo": {
+    "fullName": "Law Che P. Gotgot",
+    "label": "IT Student",
+    "subtitle": "Aspiring Web Developer",
+    "role": "IT Student / Aspiring Web Developer",
+    "course": "Bachelor of Arts in Information Technology (BSIT)",
+    "yearLevel": "3rd Year",
+    "location": "Esperanza, Agusan del Sur",
+    "motto": "Craft your world. Master your mind. Surpass your limits.",
+    "intro": "Just a student who likes turning ideas into working web pages.",
+    "image": {
+      "src": "images/profile.jpg",
+      "alt": "Portrait of Law Che P. Gotgot wearing a gray blazer over a white blouse"
+    },
+    "buttons": [
+      { "label": "View My Projects", "target": "projects", "style": "primary" },
+      { "label": "Contact Me", "target": "contact", "style": "secondary" }
+    ]
+  },
+
+  "about": {
+    "paragraphs": [
+      "I'm Law, a 3rd year BSIT student at Caraga State University - Main Campus, based in Esperanza, Agusan del Sur. I got into IT because I like figuring out how things work and then building my own version of them."
+    ],
+    "interests": ["Web development", "Programming", "Graphic design", "Exploring new things"],
+    "goals": [
+      "Get more confident with JavaScript and back-end basics",
+      "Finish more complete projects, not just class exercises",
+      "Keep my GitHub active so my progress is easy to see"
+    ],
+    "statement": "Craft your world. Master your mind. Surpass your limits.",
+    "facts": [
+      { "label": "Course", "value": "BSIT" },
+      { "label": "Year level", "value": "3rd Year" },
+      { "label": "School", "value": "Caraga State University - Main Campus" },
+      { "label": "Based in", "value": "Esperanza, Agusan del Sur" }
+    ]
+  },
+
+  "skills": [
+    {
+      "category": "Web Development",
+      "items": ["HTML5", "CSS3", "JavaScript", "PHP"]
+    },
+    {
+      "category": "Programming Languages",
+      "items": ["Python", "Java", "C", "C++"]
+    },
+    {
+      "category": "Tools and Technologies",
+      "items": ["Git", "GitHub", "Visual Studio Code", "PostgreSQL"]
+    },
+    {
+      "category": "Other Skills",
+      "items": ["UI/UX Design", "Graphic Design", "Problem Solving", "Database Management"]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "PreOrderAni",
+      "category": "Web App",
+      "status": "Web App",
+      "description": "A farm marketplace prototype that connects farmers and consumers through a pre-order system. Consumers can reserve crops before harvest day.",
+      "image": "images/project1.jpg",
+      "imageAlt": "PreOrderAni home page with the headline Reserve fresh harvests and a photo of a local market",
+      "technologies": ["Nuxt 3", "Vue 3", "Pinia"],
+      "link": "https://github.com/lawwwwwwpcy/PreOrderAni18",
+      "github": "https://github.com/lawwwwwwpcy/PreOrderAni18"
+    },
+    {
+      "title": "Student Hub",
+      "category": "Web App",
+      "status": "Class activity",
+      "description": "A student records website that displays student information from a JSON data source, built from reusable components.",
+      "image": "images/student-hub.png",
+      "imageAlt": "Student Hub dashboard showing student records, courses, and active programs",
+      "technologies": ["Nuxt", "Vue 3", "Tailwind CSS", "JSON"],
+      "link": "https://github.com/lawwwwwwpcy/StudentHub",
+      "github": "https://github.com/lawwwwwwpcy/StudentHub"
+    },
+    {
+      "title": "ColorCountCV",
+      "category": "Computer Vision",
+      "status": "OpenCV",
+      "description": "A computer vision project that detects and counts red, green and blue objects from a webcam feed, showing live totals and pixel areas on screen.",
+      "image": "images/project3.jpg",
+      "imageAlt": "ColorCount CV window showing colored shapes on white paper, each outlined and labeled with its color and pixel area",
+      "technologies": ["Python", "OpenCV"],
+      "link": "https://github.com/lawwwwwwpcy-creator/ColorCountCV",
+      "github": "https://github.com/lawwwwwwpcy-creator/ColorCountCV"
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Esperanza Central Elementary School",
+      "program": "Elementary Education",
+      "year": "",
+      "period": "2012-2018",
+      "description": ""
+    },
+    {
+      "institution": "Esperanza National High School - Junior High School",
+      "program": "Junior High School",
+      "year": "",
+      "period": "2018-2022",
+      "description": ""
+    },
+    {
+      "institution": "Esperanza National High School - Senior High School",
+      "program": "Senior High School",
+      "year": "",
+      "period": "2022-2024",
+      "description": ""
+    },
+    {
+      "institution": "Caraga State University - Main Campus",
+      "program": "Bachelor of Arts in Information Technology",
+      "year": "3rd Year",
+      "period": "",
+      "logo": "images/CSU-Official-Seal.webp",
+      "description": "Currently taking IT courses that cover web development, databases, programming and computer vision."
+    }
+  ],
+
+  "contact": {
+    "intro": "Have a project or role in mind? Let's talk.",
+    "email": "lawche.gotgot@carsu.edu.ph"
+  },
+
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/lawwwwwwpcy",
+      "display": "github.com/lawwwwwwpcy"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/law-che-piedad-gotgot-664949422/",
+      "display": "linkedin.com/in/law-che-piedad-gotgot"
+    }
+  ],
+
+  "footer": {
+    "text": "© 2026 All rights reserved.",
+    "backToTop": "Back to top"
+  }
+}
