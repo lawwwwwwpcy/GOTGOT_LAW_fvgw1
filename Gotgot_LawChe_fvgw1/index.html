@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Personal portfolio of Law Che P. Gotgot, a 3rd year IT student and aspiring web developer.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="mobile-bar">
+    <a class="logo" href="#home" data-logo></a>
+    <button class="icon-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"></button>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <header class="sidebar" id="sidebar">
+    <a class="logo" href="#home" data-logo></a>
+    <p class="sidebar-caption">Law's Portfolio</p>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list" id="nav-list"></ul>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="theme-toggle" id="theme-toggle" type="button"></button>
+    </div>
+  </header>
+
+  <div class="page">
+    <main id="main">
+      <div class="status" id="loader" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <span>Loading portfolio…</span>
+      </div>
+
+      <div class="status status-error" id="error" role="alert" hidden>
+        <h2>The portfolio data didn't load</h2>
+        <p id="error-detail"></p>
+        <button class="btn btn-primary" id="retry" type="button">Try again</button>
+      </div>
+
+      <div id="content" hidden>
+        <section class="section hero" id="home" aria-labelledby="hero-heading">
+          <div class="container hero-grid">
+            <div class="hero-text">
+              <h1 id="hero-heading"></h1>
+              <p class="hero-role" id="hero-role"></p>
+              <p class="hero-intro" id="hero-intro"></p>
+              <div class="btn-row" id="hero-buttons"></div>
+            </div>
+            <figure class="hero-photo">
+              <img id="hero-image" alt="" width="734" height="845" fetchpriority="high">
+            </figure>
+          </div>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-title">
+          <div class="container">
+            <h2 class="section-title" id="about-title"></h2>
+            <div class="about-grid">
+              <figure class="about-photo">
+                <img id="about-image" alt="" width="734" height="845" loading="lazy">
+              </figure>
+              <div class="about-text">
+                <div id="about-paragraphs"></div>
+                <h3>Interests</h3>
+                <ul class="chips" id="about-interests"></ul>
+                <h3>Learning goals</h3>
+                <ul class="goal-list" id="about-goals"></ul>
+                <p class="statement" id="about-statement"></p>
+              </div>
+            </div>
+            <dl class="facts" id="about-facts"></dl>
+          </div>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
+          <div class="container">
+            <h2 class="section-title" id="skills-title"></h2>
+            <div class="skills-grid" id="skills-list"></div>
+          </div>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+          <div class="container">
+            <h2 class="section-title" id="projects-title"></h2>
+            <div class="filters" id="project-filters" role="group" aria-label="Filter projects by type"></div>
+            <div class="projects-grid" id="projects-list"></div>
+          </div>
+        </section>
+
+        <section class="section" id="education" aria-labelledby="education-title">
+          <div class="container">
+            <h2 class="section-title" id="education-title"></h2>
+            <ol class="timeline" id="education-list"></ol>
+          </div>
+        </section>
+
+        <section class="section" id="contact" aria-labelledby="contact-title">
+          <div class="container">
+            <h2 class="section-title" id="contact-title"></h2>
+            <p class="contact-intro" id="contact-intro"></p>
+            <ul class="contact-list" id="contact-list"></ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="logo footer-logo" href="#home" data-logo aria-label="Batas portfolio home"></a>
+        <p id="footer-text"></p>
+      </div>
+      <button class="btn btn-secondary btn-small" id="back-to-top" type="button"></button>
+    </footer>
+  </div>
+</body>
+</html>
