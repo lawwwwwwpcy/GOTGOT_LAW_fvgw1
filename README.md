@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Law Che P. Gotgot | JSON-Driven Personal Portfolio
 
 **Author:** Law Che P. Gotgot, 3rd Year BSIT, Caraga State University - Main Campus
@@ -70,3 +71,6 @@ Add your desktop and mobile screenshots from the deployed site here:
 ## Notes
 
 PreOrderAni, Student Hub and ColorCountCV are class projects and prototypes, not production sites.
+=======
+# GOTGOT_LAW_fvgw1
+>>>>>>> b51599c6354a2fa96516d2fbcf47f79db3bd7622
